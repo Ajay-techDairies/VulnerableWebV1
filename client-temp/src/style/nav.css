@@ -1,0 +1,29 @@
+nav {
+    background: #161b22;
+    border-bottom: 1px solid #30363d;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c9d1d9;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.25s;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+nav a:hover {
+    color: #58a6ff;
+    background: #21262d;
+}
+
+nav a.active {
+    background: #238636;
+    color: white;
+}
